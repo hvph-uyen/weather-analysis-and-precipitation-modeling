@@ -4,9 +4,9 @@
 
 | Thành viên           | MSSV     |
 | :-----------------   | :--------|
-| Phạm Hương Trà       | 23120177 |
-| Hàn Vũ Phương Uyên   | 23120106 |
 | Trần Minh Trọng      | 23120100 |
+| Hàn Vũ Phương Uyên   | 23120106 |
+| Phạm Hương Trà       | 23120177 |
 | Bạch Trương Tấn Phát | 23120316 |
 
 ---
